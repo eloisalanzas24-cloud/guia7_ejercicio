@@ -1,22 +1,9 @@
-<div id="<%= dom_id estudiante %>">
-  <p>
-    <strong>Nombres:</strong>
-    <%= estudiante.nombres %>
-  </p>
-
-  <p>
-    <strong>Apellidos:</strong>
-    <%= estudiante.apellidos %>
-  </p>
-
-  <p>
-    <strong>Carrera:</strong>
-    <%= estudiante.carrera %>
-  </p>
-
-  <p>
-    <strong>Carnet:</strong>
-    <%= estudiante.carnet %>
-  </p>
-
-</div>
+<tr>
+  <td><%= estudiante.nombres %></td>
+  <td><%= estudiante.apellidos %></td>
+  <td><%= estudiante.carrera %></td>
+  <td><%= estudiante.carnet %></td>
+  <td><%= link_to 'Show', estudiante, class: "btn btn-info btn-sm" %></td>
+  <td><%= link_to 'Edit', edit_estudiante_path(estudiante), class: "btn btn-warning btn-sm" %></td>
+  <td><%= link_to 'Destroy', estudiante, method: :delete, data: { confirm: '¿Seguro?' }, class: "btn btn-danger btn-sm" %></td>
+</tr>

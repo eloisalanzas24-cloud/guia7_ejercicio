@@ -1,10 +1,9 @@
-<p style="color: green"><%= notice %></p>
+<h1>Detalle del Estudiante</h1>
 
-<%= render @estudiante %>
+<p><strong>Nombres:</strong> <%= @estudiante.nombres %></p>
+<p><strong>Apellidos:</strong> <%= @estudiante.apellidos %></p>
+<p><strong>Carrera:</strong> <%= @estudiante.carrera %></p>
+<p><strong>Carnet:</strong> <%= @estudiante.carnet %></p>
 
-<div>
-  <%= link_to "Edit this estudiante", edit_estudiante_path(@estudiante) %> |
-  <%= link_to "Back to estudiantes", estudiantes_path %>
-
-  <%= button_to "Destroy this estudiante", @estudiante, method: :delete %>
-</div>
+<%= link_to 'Volver', estudiantes_path, class: "btn btn-secondary" %>
+<%= link_to 'Editar', edit_estudiante_path(@estudiante), class: "btn btn-warning" %>
